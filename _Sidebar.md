@@ -6,6 +6,7 @@
 * [velocity](velocity)
 * [rotation](rotation)
 * [earth](earth)
+* [raster](raster)
 
 ## [Data Reference](Data)
 * [Reconstruction Models](Reconstruction-Models)
