@@ -21,5 +21,11 @@ The raster query function allows users to get data value at a given location on 
 
 nan or the value at the given location
 
+
+**Examples:**
+
+https://github.com/GPlates/gplates_web_service_doc/blob/master/python/test_raster_query.py
+
+
 ---
 
