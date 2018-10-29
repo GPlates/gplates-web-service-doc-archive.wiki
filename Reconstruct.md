@@ -8,11 +8,11 @@ The 'reconstruct' functions provide the basic reconstruction functionality famil
 
 http GET request to reconstruct points
 
-**usage**
+**Usage**
     
     http-address-to-gws/reconstruct/reconstruct_points/points=*points*&plate_id=*anchor_plate_id*&time=*reconstruction_time*&model=*reconstruction_model*
     
-**parameters:**
+**Parameters:**
 
 *points* : list of points long,lat comma separated coordinates of points to be reconstructed [Required]
 
@@ -22,9 +22,26 @@ http GET request to reconstruct points
 
 *model* : name for reconstruction model [defaults to default model from web service settings]
 
-**returns:**
+*reverse* : the flag to control the direction of reconstruction. If this flag is in the url, the function will calculate the present-day coordinates of the given paleo-coordinates.
 
-json list of long,lat reconstructed coordinates
+**Returns:**
+
+Reconstructed coordinates in GeoJSON format.
+
+**Examples:**
+
+**E1**: Reconstruct two coordinates((lon:95,lat:54)(lon:142,lat:-33)) back to 140 million years ago using the "SETON2012" reconstruction model. The function returns the reconstructed coordinates in the valid GeoJSON format. [Available Reconstruction Models](https://github.com/GPlates/gplates_web_service_doc/wiki/Reconstruction-Models) 
+
+**_URL_**: [https://gws.gplates.org/reconstruct/reconstruct_points/?points=95,54,142,-33&time=140&model=SETON2012](https://gws.gplates.org/reconstruct/reconstruct_points/?points=95,54,142,-33&time=140&model=SETON2012)
+
+    Return: {"type":"MultiPoint","coordinates":[[84.99,59.26],[123.37,-65.76]]}
+
+**E2**: Reverse reconstruct the two paloe-coordinates ((lon:84.99,lat:59.26)(lon:123.37,lat:-65.76)) to present day.
+
+**_URL_**: [https://gws.gplates.org/reconstruct/reconstruct_points/?points=84.99,59.26,123.37,-65.76&time=140&model=SETON2012&reverse](https://gws.gplates.org/reconstruct/reconstruct_points/?points=84.99,59.26,123.37,-65.76&time=140&model=SETON2012&reverse)
+
+    Return: {"type":"MultiPoint","coordinates":[[95.01,54.00],[142.00,-33.00]]}
+
 
 ---
 ## reconstruct/coastlines
