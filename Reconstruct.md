@@ -8,7 +8,7 @@ The 'reconstruct' functions provide the basic reconstruction functionality famil
 
 http GET request to reconstruct points
 
-**Endpoint**
+**Endpoint:**
     
     https://gws.gplates.org/reconstruct/reconstruct_points/
     
