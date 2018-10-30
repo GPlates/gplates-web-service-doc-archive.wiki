@@ -8,13 +8,13 @@ The 'reconstruct' functions provide the basic reconstruction functionality famil
 
 http GET request to reconstruct points
 
-**Usage**
+**Endpoint**
     
-    http-address-to-gws/reconstruct/reconstruct_points/points=*points*&plate_id=*anchor_plate_id*&time=*reconstruction_time*&model=*reconstruction_model*
+    https://gws.gplates.org/reconstruct/reconstruct_points/
     
 **Parameters:**
 
-*points* : list of points long,lat comma separated coordinates of points to be reconstructed [Required]
+*points* : list of points lon,lat comma separated coordinates of points to be reconstructed [Required]
 
 *anchor_plate_id* : integer value for reconstruction anchor plate id [default=0]
 
@@ -56,7 +56,7 @@ _URL_: [https://gws.gplates.org/reconstruct/reconstruct_points/?points=95,54&tim
 
 [https://gws.gplates.org/reconstruct/reconstruct_points/?points=-100,50,160,10,100,50&time=100&model=PALEOMAP&return_null_points](https://gws.gplates.org/reconstruct/reconstruct_points/?points=-100,50,160,10,100,50&time=100&model=PALEOMAP&return_null_points)
 
-    {"type":"MultiPoint","coordinates":[[-56.84,47.13],null,[89.38,52.58]]}
+    Return: {"type":"MultiPoint","coordinates":[[-56.84,47.13],null,[89.38,52.58]]}
 
 ---
 ## reconstruct/coastlines
