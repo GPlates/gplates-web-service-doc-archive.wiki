@@ -178,7 +178,7 @@ Reconstructed GeoJSON feature collection.
 
 **Examples:**
 
-[https://gws.gplates.org/reconstruct/reconstruct_feature_collection/?feature_collection={"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[23,-20],[-9,35],[14,44],[23,-20]]]},"properties":{}}]}&time=140&model=SETON2012](https://gws.gplates.org/reconstruct/reconstruct_feature_collection/?feature_collection={"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[23,-20],[-9,35],[14,44],[23,-20]]]},"properties":{}}]}&time=140&model=SETON2012)
+Check out the [online demo](https://portal.gplates.org/service/d3_demo/?view=feature_collection)
 
 ---
 ## Reconstruct File
