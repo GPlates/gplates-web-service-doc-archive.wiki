@@ -9,7 +9,7 @@ Goto:
 * [Reconstruct Static Plate Polygons](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructstatic_polygons)
 * [Reconstruct Motion Path](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructmotion_path)
 * [Reconstruct Feature Collection](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructreconstruct_feature_collection)
-* [Reconstruct File](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructreconstruct_file)
+* [Reconstruct File](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-file)
 ---
 ## Reconstruct Points(Location Coordinates)
 
@@ -95,15 +95,15 @@ GeoJSON data containing reconstructed coastline features
 See the result in an [interactive map](https://portal.gplates.org/service/d3_demo/).
 
 ---
-## reconstruct/static_polygons
+## Reconstruct Static Plate Polygons
 
-http GET request to retrieve reconstructed static polygons
+http GET request to retrieve reconstructed static plate polygons
 
-**usage**
+**Endpoint:**
     
-    http-address-to-gws/reconstruct/static_polygons/plate_id=*anchor_plate_id*&time=*reconstruction_time*&model=*reconstruction_model*
+    https://gws.gplates.org/reconstruct/static_polygons
     
-**parameters:**
+**Parameters:**
 
 *anchor_plate_id* : integer value for reconstruction anchor plate id [default=0]
 
@@ -111,20 +111,28 @@ http GET request to retrieve reconstructed static polygons
 
 *model* : name for reconstruction model [defaults to default model from web service settings]
 
-**returns:**
+**Returns:**
 
-json containing reconstructed coastline features
+GeoJSON data containing reconstructed static plate polygons.
+
+**Examples:**
+
+**E1:**
+
+    [https://gws.gplates.org/reconstruct/static_polygons/?time=100](https://gws.gplates.org/reconstruct/static_polygons/?time=100)
 
 ---
-## reconstruct/motion_path
+## Reconstruct Motion Path
 
-http GET request to retrieve reconstructed static polygons
+http GET request to retrieve reconstructed motion path
 
-**usage**
+**Endpoint:**
     
-    http-address-to-gws>/reconstruct/motion_path/seedpoints=*points*&timespec=*time_list*&fixplate=*fixed_plate_id*&movplate=*moving_plate_id*&time=*reconstruction_time*&model=*reconstruction_model*
-    
-*seedpoints* : integer value for reconstruction anchor plate id [required]
+    https://gws.gplates.org/reconstruct/motion_path
+ 
+**Parameters:**
+   
+*seedpoints* : seed points[required]
 
 *timespec* : specification for times for motion path construction, in format 'mintime,maxtime,increment' [defaults to '0,100,10']
 
@@ -136,34 +144,41 @@ http GET request to retrieve reconstructed static polygons
 
 *model* : name for reconstruction model [defaults to default model from web service settings]
 
-**returns:**  
+**Returns:**  
 
-json containing reconstructed motion path features
+GeoJSON containing reconstructed motion path features
+
+**Examples:**
+
     
 ---
-## reconstruct/reconstruct_feature_collection
+## Reconstruct Feature Collection
 
-http GET request to reconstruct a geojson feature. Each feature will be assigned a plate id and moved back in time using the given reconstruction model. Input must be specified as geojson in the http string, and reconstructed features will be returned in GeoJSON format.
+http GET request to reconstruct a GeoJSON feature collection. Each feature will be assigned a plate id and moved back in time using the given reconstruction model. Input must be specified as GeoJSON string, and reconstructed features will be returned in GeoJSON format.
 
 [TODO - currently the 'time' parameter is actually specified as 'geologicage', need to make consistent with other apps]
 
-**usage**
+**Endpoint:**
     
-    http-address-to-gws>/reconstruct/reconstruct_feature_collection/?time=*reconstruction_time*&feature_collection=*geojson*&idfield=*id_field_name*
+    https://gws.gplates.org/reconstruct/reconstruct_feature_collection
 
-**parameters:**
+**Parameters:**
 
-*points* : geojson feature collection to be reconstructed [Required]
+*feature_collection* : GeoJSON feature collection to be reconstructed [Required]
 
 *anchor_plate_id* : integer value for reconstruction anchor plate id [default=0]
 
-*geologicage* : time for reconstruction [required]
+*time* : time for reconstruction [required]
 
 *model* : name for reconstruction model [defaults to default model from web service settings]
 
-**returns:** 
+**Returns:** 
 
-reconstructed geojson feature collection
+Reconstructed GeoJSON feature collection.
+
+**Examples:**
+
+[https://gws.gplates.org/reconstruct/reconstruct_feature_collection/?feature_collection={"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[23,-20],[-9,35],[14,44],[23,-20]]]},"properties":{}}]}&time=140&model=SETON2012](https://gws.gplates.org/reconstruct/reconstruct_feature_collection/?feature_collection={"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[23,-20],[-9,35],[14,44],[23,-20]]]},"properties":{}}]}&time=140&model=SETON2012)
 
 ---
 ## Reconstruct File
