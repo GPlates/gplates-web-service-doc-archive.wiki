@@ -119,7 +119,7 @@ GeoJSON data containing reconstructed static plate polygons.
 
 **E1:**
 
-    [https://gws.gplates.org/reconstruct/static_polygons/?time=100](https://gws.gplates.org/reconstruct/static_polygons/?time=100)
+[https://gws.gplates.org/reconstruct/static_polygons/?time=100](https://gws.gplates.org/reconstruct/static_polygons/?time=100)
 
 ---
 ## Reconstruct Motion Path
@@ -150,7 +150,7 @@ GeoJSON containing reconstructed motion path features
 
 **Examples:**
 
-    https://gws.gplates.org/reconstruct/motion_path/?seedpoints=12,21&movplate=701&timespec=0,100,5
+[https://gws.gplates.org/reconstruct/motion_path/?seedpoints=12,21&movplate=701&timespec=0,100,5](https://gws.gplates.org/reconstruct/motion_path/?seedpoints=12,21&movplate=701&timespec=0,100,5)
     
 ---
 ## Reconstruct Feature Collection
