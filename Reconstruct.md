@@ -156,8 +156,6 @@ GeoJSON containing reconstructed motion path features
 
 http GET request to reconstruct a GeoJSON feature collection. Each feature will be assigned a plate id and moved back in time using the given reconstruction model. Input must be specified as GeoJSON string, and reconstructed features will be returned in GeoJSON format.
 
-[TODO - currently the 'time' parameter is actually specified as 'geologicage', need to make consistent with other apps]
-
 **Endpoint:**
     
     https://gws.gplates.org/reconstruct/reconstruct_feature_collection
