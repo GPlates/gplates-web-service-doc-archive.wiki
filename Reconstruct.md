@@ -3,6 +3,13 @@ The 'reconstruct' functions provide the basic reconstruction functionality famil
 * reconstruct point coordinates provided as part of the http request
 * generate features that track the reconstructed motion of plates through time
 
+Goto:
+* [Reconstruct Points](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-pointslocation-coordinates)
+* [Reconstruct Coastlines](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-coastlines)
+* [Reconstruct Static Plate Polygons](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructstatic_polygons)
+* [Reconstruct Motion Path](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructmotion_path)
+* [Reconstruct Feature Collection](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructreconstruct_feature_collection)
+* [Reconstruct File](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructreconstruct_file)
 ---
 ## Reconstruct Points(Location Coordinates)
 
@@ -157,3 +164,10 @@ http GET request to reconstruct a geojson feature. Each feature will be assigned
 **returns:** 
 
 reconstructed geojson feature collection
+
+---
+## Reconstruct File
+
+**Endpoint:**
+
+    https://gws.gplates.org/reconstruct/reconstruct_files
