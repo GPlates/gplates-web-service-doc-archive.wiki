@@ -6,9 +6,9 @@ The 'reconstruct' functions provide the basic reconstruction functionality famil
 Goto:
 * [Reconstruct Points](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-pointslocation-coordinates)
 * [Reconstruct Coastlines](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-coastlines)
-* [Reconstruct Static Plate Polygons](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructstatic_polygons)
-* [Reconstruct Motion Path](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructmotion_path)
-* [Reconstruct Feature Collection](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstructreconstruct_feature_collection)
+* [Reconstruct Static Plate Polygons](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-static-plate-polygons)
+* [Reconstruct Motion Path](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-motion-path)
+* [Reconstruct Feature Collection](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-feature-collection)
 * [Reconstruct File](https://github.com/GPlates/gplates_web_service_doc/wiki/reconstruct#reconstruct-file)
 ---
 ## Reconstruct Points(Location Coordinates)
@@ -186,3 +186,13 @@ Reconstructed GeoJSON feature collection.
 **Endpoint:**
 
     https://gws.gplates.org/reconstruct/reconstruct_files
+
+**Parameters:**
+
+*time* : time for reconstruction [required]
+
+*model* : name for reconstruction model [defaults to default model from web service settings]
+
+**Examples:**
+
+Check out the [live demo](http://portal.gplates.org/service/reconstruct_file_page/#)
