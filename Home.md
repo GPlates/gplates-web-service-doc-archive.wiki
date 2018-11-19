@@ -119,7 +119,7 @@ WIKIDOC TOCXSL -->
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-Welcome to the gplates-web wiki!
+Welcome to the GPlates Web Service wiki!
 
 These pages provide documentation for users of the gplates web service API
 
