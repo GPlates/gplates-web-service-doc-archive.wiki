@@ -59,15 +59,15 @@ _URL_: [https://gws.gplates.org/reconstruct/reconstruct_points/?points=95,54&tim
     Return: {"type":"MultiPoint","coordinates":[[-56.84,47.13],null,[89.38,52.58]]}
 
 ---
-## reconstruct/coastlines
+## Reconstruct Coastlines
 
 http GET request to retrieve reconstructed coastline polygons
 
-**usage**
+**Endpoint:**
     
-    http-address-to-gws/reconstruct/coastlines/plate_id=*anchor_plate_id*&time=*reconstruction_time*&model=*reconstruction_model*
+    https://gws.gplates.org/reconstruct/coastlines/
     
-**parameters:**
+**Parameters:**
 
 *anchor_plate_id* : integer value for reconstruction anchor plate id [default=0]
 
@@ -75,9 +75,17 @@ http GET request to retrieve reconstructed coastline polygons
 
 *model* : name for reconstruction model [defaults to default model from web service settings]
 
-**returns:**
+**Returns:**
 
-json containing reconstructed coastline features
+GeoJSON data containing reconstructed coastline features
+
+**Examples:**
+
+**E4:** Reconstruct the coastlines back to 140Ma using [SETON2012](https://github.com/GPlates/gplates_web_service_doc/wiki/Reconstruction-Models#seton2012) model.
+
+[https://gws.gplates.org/reconstruct/coastlines/?&time=140&model=SETON2012](https://gws.gplates.org/reconstruct/coastlines/?&time=140&model=SETON2012)
+
+See the result in an [interactive map](https://portal.gplates.org/service/d3_demo/).
 
 ---
 ## reconstruct/static_polygons
