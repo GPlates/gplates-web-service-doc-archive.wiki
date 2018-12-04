@@ -194,4 +194,6 @@ Check out the [online demo](https://portal.gplates.org/service/d3_demo/?view=fea
 
 **Examples:**
 
-Check out the [live demo](http://portal.gplates.org/service/reconstruct_file_page/#)
+Check out the [online live demo](https://portal.gplates.org/service/reconstruct_file_page/#).
+
+A Python example of using this service can be found [here](https://github.com/GPlates/gplates-web-service/blob/master/django/GWS/test/test_reconstruct_files.py).
