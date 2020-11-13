@@ -27,7 +27,13 @@ All models by default comprise a minimum of a rotation model and a set of static
    [more info](https://www.earthbyte.org/paleomap-paleoatlas-for-gplates/)
 
 ---
-### MATTHEWS2016
+### MATTHEWS2016_mantle_ref
+   * Available Layers: [Coastlines | Topological Plate Polygons]
+   * Timespan: [0 - 410 Ma]  
+   [more info](https://www.earthbyte.org/global-plate-boundary-evolution-and-kinematics-since-the-late-paleozoic/)
+
+---
+###  MATTHEWS2016_pmag_ref
    * Available Layers: [Coastlines | Topological Plate Polygons]
    * Timespan: [0 - 410 Ma]  
    [more info](https://www.earthbyte.org/global-plate-boundary-evolution-and-kinematics-since-the-late-paleozoic/)
