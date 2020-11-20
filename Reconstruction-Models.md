@@ -17,8 +17,10 @@ All models by default comprise a minimum of a rotation model and a set of static
 ---
 ### GOLONKA
    * Available Layers: [Coastlines] 
-   * Timespan: [0 - 550 Ma]    
+   * Timespan: [0 - 550 Ma]  
    [more info](https://www.earthbyte.org/towards-community-driven-paleogeographic-reconstructions-integrating-open-access-paleogeographic-and-paleobiology-data-with-plate-tectonics/)
+
+**Note: The GOLONKA model currently won’t work for any present-day ocean point.** 
 
 ---
 ### PALEOMAP
