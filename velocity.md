@@ -1,5 +1,5 @@
 
-The velocity functions provide access to plate velocity vectors computed from reconstruction models. For all models, velocity vectors can be computed within reconstructed static polygons. For models with toplogical polygons, a separate function allows the velocity vectors across the entire globe to be computed.
+The velocity functions provide access to plate velocity vectors computed from reconstruction models. For all models, velocity vectors can be computed within reconstructed static polygons. For models with topological polygons, a separate function allows the velocity vectors across the entire globe to be computed.
 
 ---
 ## velocity/plate_polygons
